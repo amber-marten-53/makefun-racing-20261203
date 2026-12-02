@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111c2d">
+  <title>BRINE//VECTOR — the salt circuit</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="race" aria-label="BRINE VECTOR salt circuit racing game"></canvas>
+  <header id="masthead"><div class="brand">BRINE<span>//</span>VECTOR<small>INDEPENDENT SALT CIRCUIT · 07</small></div><div class="event"><span class="live-dot"></span><span id="event-name">SALT CROWN / DUSK GRAND PRIX</span><small>6 DRIVERS &nbsp; / &nbsp; 3 LAPS &nbsp; / &nbsp; ONE LINE</small></div><button id="sound" class="quiet" title="Toggle synthesized sound (M)">SOUND OFF</button><button id="pause" class="quiet" title="Pause race (P)">Ⅱ</button></header>
+  <aside id="timing"><div class="eyebrow">LIVE TIMING</div><div class="position"><strong id="position">06</strong><span>/ 06<small>POSITION</small></span></div><div id="standings"></div><div class="sector-box"><span class="eyebrow">RACE CLOCK</span><strong id="clock">00:00.000</strong><div><span>BEST LAP</span><b id="best">—</b></div><div><span>LAST LAP</span><b id="last">—</b></div></div></aside>
+  <div id="lap-panel"><span class="eyebrow">LAP</span><strong id="lap">01<span> / 03</span></strong><div id="sector-bars"><i></i><i></i><i></i></div></div>
+  <div id="callout" role="status" aria-live="polite"></div>
+  <div id="countdown"></div>
+  <div id="speed-panel"><div class="speed-line"><strong id="speed">000</strong><span>KM/H<small id="gear">N</small></span></div><div id="rev-track"><i></i></div><div class="energy-label"><span>VECTOR CELL</span><b id="charge">65%</b></div><div id="energy-track"><i></i></div><div id="drive-state">GRID HOLD</div></div>
+  <footer><div><span class="key">W S</span> THROTTLE / BRAKE &nbsp; <span class="key">A D</span> STEER &nbsp; <span class="key">SPACE</span> DRIFT &nbsp; <span class="key">SHIFT</span> VECTOR BOOST</div><div><span class="key">R</span> RECOVER &nbsp; <span class="key">P</span> PAUSE &nbsp; <span class="key">C</span> CAMERA</div></footer>
+  <section id="garage" class="overlay"><div class="garage-card"><div class="eyebrow">AFTER THE TIDE, WE RACE.</div><h1>THE SALT<br>IS YOURS<span>.</span></h1><p>Six machines. Three laps. Carve the salt crown.<br>Brake before a bend. Slide to charge. Boost on exit.</p><div class="selector-label">01 / CHOOSE YOUR MACHINE</div><div id="car-choices" class="choices"></div><div class="selector-label">02 / CHOOSE YOUR CIRCUIT</div><div id="track-choices" class="choices tracks"></div><button id="start" class="primary">TAKE THE GRID <span>↗</span></button><div class="garage-note">ENTER TO RACE · ARROW KEYS ALSO WORK · MOUSE DRIVE AVAILABLE</div><label class="mouse-option"><input type="checkbox" id="mouse-drive"> Mouse steering · point to steer, hold left to accelerate, right to brake</label></div><div class="garage-side"><div class="edition">07<br><span>LOW TIDE EDITION</span></div><div class="garage-spec">ORIGINAL MACHINES<br>HAND-DRAWN CIRCUITS<br>NO SIGNAL REQUIRED</div></div></section>
+  <section id="pause-screen" class="overlay hidden"><div class="modal"><div class="eyebrow">ENGINES IDLE</div><h2>HOLD YOUR LINE.</h2><p>Your race will wait here.</p><button id="resume" class="primary">BACK TO THE SALT ↗</button><button id="exit" class="secondary">RETURN TO GARAGE</button></div></section>
+  <section id="finish-screen" class="overlay hidden"><div class="result-card"><div class="eyebrow">CHEQUERED FLAG / CLASSIFICATION</div><h2 id="result-title">LINE CROSSED.</h2><p id="result-subtitle"></p><div class="result-stats"><div><span>RACE TIME</span><b id="result-time"></b></div><div><span>BEST LAP</span><b id="result-best"></b></div><div><span>DRIFT CHARGE</span><b id="result-drift"></b></div></div><div id="results"></div><button id="again" class="primary">RACE AGAIN ↗</button><button id="garage-return" class="secondary">CHANGE MACHINE / CIRCUIT</button></div></section>
+  <script src="tracks.js"></script>
+  <script src="physics.js"></script>
+  <script src="sound.js"></script>
+  <script src="render.js"></script>
+  <script src="race.js"></script>
+</body>
+</html>

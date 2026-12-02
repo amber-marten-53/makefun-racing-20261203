@@ -1,0 +1,6 @@
+[
+  { "name": "1-salt-crown.jpg", "query": "?shot=play" },
+  { "name": "2-drift-charge.jpg", "query": "?shot=drift" },
+  { "name": "3-glass-final.jpg", "query": "?track=1&shot=final" },
+  { "name": "4-classification.jpg", "query": "?shot=end" }
+]

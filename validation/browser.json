@@ -1,0 +1,265 @@
+{
+  "status": "PASS",
+  "browser": "Chromium 154",
+  "entry": "file:// game/index.html",
+  "keyboard": "accelerate / steer / pause / recover / sound",
+  "mouse": "steer / throttle",
+  "viewports": [
+    "1280x800",
+    "1024x768",
+    "1440x900"
+  ],
+  "errors": [],
+  "remoteRequests": [],
+  "scenes": [
+    {
+      "file": "1-salt-crown.jpg",
+      "bytes": 124365,
+      "state": {
+        "phase": "racing",
+        "clock": 8.000000000000187,
+        "rank": 1,
+        "track": "SALT CROWN",
+        "player": {
+          "x": -212.90175238131752,
+          "y": -299.3641885390158,
+          "speed": 233.50690764704822,
+          "lap": 0,
+          "distance": 1648.5703654659194,
+          "charge": 1,
+          "drift": 0.496716465439388,
+          "finishTime": null,
+          "lapTimes": []
+        },
+        "racers": [
+          {
+            "id": 0,
+            "lap": 0,
+            "distance": 1648.5703654659194,
+            "finished": false
+          },
+          {
+            "id": 1,
+            "lap": 0,
+            "distance": 1567.6019988200867,
+            "finished": false
+          },
+          {
+            "id": 2,
+            "lap": 0,
+            "distance": 1586.5885216210702,
+            "finished": false
+          },
+          {
+            "id": 3,
+            "lap": 0,
+            "distance": 1605.6565939845134,
+            "finished": false
+          },
+          {
+            "id": 4,
+            "lap": 0,
+            "distance": 1534.715271552181,
+            "finished": false
+          },
+          {
+            "id": 5,
+            "lap": 0,
+            "distance": 1648.5703654659194,
+            "finished": false
+          }
+        ],
+        "frozen": true
+      }
+    },
+    {
+      "file": "2-drift-charge.jpg",
+      "bytes": 125791,
+      "state": {
+        "phase": "racing",
+        "clock": 17.59166666666631,
+        "rank": 2,
+        "track": "SALT CROWN",
+        "player": {
+          "x": -209.32563003528455,
+          "y": 321.51853601181625,
+          "speed": 242.62604940802152,
+          "lap": 1,
+          "distance": 3808.8807042039457,
+          "charge": 1,
+          "drift": 0.30024335431966503,
+          "finishTime": null,
+          "lapTimes": [
+            15.67499999999975
+          ]
+        },
+        "racers": [
+          {
+            "id": 0,
+            "lap": 1,
+            "distance": 3808.8807042039457,
+            "finished": false
+          },
+          {
+            "id": 1,
+            "lap": 1,
+            "distance": 3644.336026894273,
+            "finished": false
+          },
+          {
+            "id": 2,
+            "lap": 1,
+            "distance": 3744.6925462590807,
+            "finished": false
+          },
+          {
+            "id": 3,
+            "lap": 1,
+            "distance": 3774.065886784156,
+            "finished": false
+          },
+          {
+            "id": 4,
+            "lap": 1,
+            "distance": 3674.635973032049,
+            "finished": false
+          },
+          {
+            "id": 5,
+            "lap": 1,
+            "distance": 3898.5758040940927,
+            "finished": false
+          }
+        ],
+        "frozen": true
+      }
+    },
+    {
+      "file": "3-glass-final.jpg",
+      "bytes": 124501,
+      "state": {
+        "phase": "racing",
+        "clock": 36.49166666666524,
+        "rank": 2,
+        "track": "GLASS NEEDLE",
+        "player": {
+          "x": -537.5662622622963,
+          "y": 199.47554476375703,
+          "speed": 191.76821518759374,
+          "lap": 2,
+          "distance": 7915.647589915152,
+          "charge": 0.8753636040504912,
+          "drift": 0.28948873757362514,
+          "finishTime": null,
+          "lapTimes": [
+            17.27499999999966,
+            16.208333333332416
+          ]
+        },
+        "racers": [
+          {
+            "id": 0,
+            "lap": 2,
+            "distance": 7915.647589915152,
+            "finished": false
+          },
+          {
+            "id": 1,
+            "lap": 2,
+            "distance": 7573.893630305978,
+            "finished": false
+          },
+          {
+            "id": 2,
+            "lap": 2,
+            "distance": 7863.2955324346385,
+            "finished": false
+          },
+          {
+            "id": 3,
+            "lap": 2,
+            "distance": 7887.126553517305,
+            "finished": false
+          },
+          {
+            "id": 4,
+            "lap": 2,
+            "distance": 7769.238055119658,
+            "finished": false
+          },
+          {
+            "id": 5,
+            "lap": 2,
+            "distance": 8180.774430689197,
+            "finished": false
+          }
+        ],
+        "frozen": true
+      }
+    },
+    {
+      "file": "4-classification.jpg",
+      "bytes": 62121,
+      "state": {
+        "phase": "finished",
+        "clock": 44.74166666666477,
+        "rank": 2,
+        "track": "SALT CROWN",
+        "player": {
+          "x": 254.8665917365096,
+          "y": 257.22841990135896,
+          "speed": 278.3386706640011,
+          "lap": 3,
+          "distance": 9962.953605050847,
+          "charge": 1,
+          "drift": 0,
+          "finishTime": 44.74166666666477,
+          "lapTimes": [
+            15.67499999999975,
+            14.541666666665842,
+            14.524999999999178
+          ]
+        },
+        "racers": [
+          {
+            "id": 0,
+            "lap": 3,
+            "distance": 9962.953605050847,
+            "finished": true
+          },
+          {
+            "id": 1,
+            "lap": 2,
+            "distance": 9537.863875404051,
+            "finished": false
+          },
+          {
+            "id": 2,
+            "lap": 2,
+            "distance": 9885.587677934613,
+            "finished": false
+          },
+          {
+            "id": 3,
+            "lap": 2,
+            "distance": 9923.04355060399,
+            "finished": false
+          },
+          {
+            "id": 4,
+            "lap": 2,
+            "distance": 9833.065724638673,
+            "finished": false
+          },
+          {
+            "id": 5,
+            "lap": 3,
+            "distance": 9962.953605050847,
+            "finished": true
+          }
+        ],
+        "frozen": true
+      }
+    }
+  ]
+}

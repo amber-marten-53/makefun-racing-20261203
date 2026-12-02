@@ -1,0 +1,187 @@
+{
+  "status": "PASS",
+  "generated_at": "2026-12-02T22:53:57.511Z",
+  "runs": [
+    {
+      "directory": "/data/work/makefun-20261203/best-racing-game-20261202-2000-delivery/run-a-Y3LHRQ",
+      "duration_ms": 102,
+      "files": [
+        {
+          "path": "dossier.json",
+          "bytes": 633866,
+          "sha256": "c73702313fbe3e01efc7e0c4354260b7e5eb19268dad2ecc58ebc416626657c3"
+        },
+        {
+          "path": "game/index.html",
+          "bytes": 4276,
+          "sha256": "5e1020dc8eced1a91d9ee02242895c063a4d96fd6cbb697588d59fb2032b8d8e"
+        },
+        {
+          "path": "game/physics.js",
+          "bytes": 7091,
+          "sha256": "64a8c10777e7526ca1d7096b3bd9ac3d279dc0ad6d8be00c951ce774e288a3cb"
+        },
+        {
+          "path": "game/race.js",
+          "bytes": 10178,
+          "sha256": "9fdf10d8ef83959072111ab8f5b55599ba7003d90726ed2737b99af5bb443e86"
+        },
+        {
+          "path": "game/render.js",
+          "bytes": 14421,
+          "sha256": "e3eabbd5340d4243a23a05ec89b95a0aec3943552af715d1160b5c93cdaaf00e"
+        },
+        {
+          "path": "game/sound.js",
+          "bytes": 2197,
+          "sha256": "2b54f7369117d5147c2588dc04f5bdfe35df6c95374547f1782aa9efa4f72530"
+        },
+        {
+          "path": "game/style.css",
+          "bytes": 7644,
+          "sha256": "6254444b7593e82445ab10beae5ea317cc7474400809c93d229626baa904fbc9"
+        },
+        {
+          "path": "game/tracks.js",
+          "bytes": 3729,
+          "sha256": "b063a2cede6463e1c03de4f80c41ac0c6511a3884f7ec4ffb4c49b5ff0f1631a"
+        },
+        {
+          "path": "screenshots/1-salt-crown.jpg",
+          "bytes": 124365,
+          "sha256": "96ee10bc91ad7e32daf7631182daf56161c97df521ec34af93b42e24a1173390"
+        },
+        {
+          "path": "screenshots/2-drift-charge.jpg",
+          "bytes": 125791,
+          "sha256": "6819fc517d36bdd7852e392464f4c9d27207acf3acde912190db04f7d0578f47"
+        },
+        {
+          "path": "screenshots/3-glass-final.jpg",
+          "bytes": 124501,
+          "sha256": "cedf231e3cd066a4e980ce1325213727b04f9e598c32d39aa55926abfb061168"
+        },
+        {
+          "path": "screenshots/4-classification.jpg",
+          "bytes": 62121,
+          "sha256": "480ce26ae7d917ad658f353c3fb4cd0535bc49975b2e97416895139d22b04f19"
+        }
+      ],
+      "manifest_sha256": "c37087e42d96c1ebcadd7c0880f8d928c8fae786d73669f46944e508026b1378"
+    },
+    {
+      "directory": "/data/work/makefun-20261203/best-racing-game-20261202-2000-delivery/run-b-KLsTs6",
+      "duration_ms": 75,
+      "files": [
+        {
+          "path": "dossier.json",
+          "bytes": 633866,
+          "sha256": "c73702313fbe3e01efc7e0c4354260b7e5eb19268dad2ecc58ebc416626657c3"
+        },
+        {
+          "path": "game/index.html",
+          "bytes": 4276,
+          "sha256": "5e1020dc8eced1a91d9ee02242895c063a4d96fd6cbb697588d59fb2032b8d8e"
+        },
+        {
+          "path": "game/physics.js",
+          "bytes": 7091,
+          "sha256": "64a8c10777e7526ca1d7096b3bd9ac3d279dc0ad6d8be00c951ce774e288a3cb"
+        },
+        {
+          "path": "game/race.js",
+          "bytes": 10178,
+          "sha256": "9fdf10d8ef83959072111ab8f5b55599ba7003d90726ed2737b99af5bb443e86"
+        },
+        {
+          "path": "game/render.js",
+          "bytes": 14421,
+          "sha256": "e3eabbd5340d4243a23a05ec89b95a0aec3943552af715d1160b5c93cdaaf00e"
+        },
+        {
+          "path": "game/sound.js",
+          "bytes": 2197,
+          "sha256": "2b54f7369117d5147c2588dc04f5bdfe35df6c95374547f1782aa9efa4f72530"
+        },
+        {
+          "path": "game/style.css",
+          "bytes": 7644,
+          "sha256": "6254444b7593e82445ab10beae5ea317cc7474400809c93d229626baa904fbc9"
+        },
+        {
+          "path": "game/tracks.js",
+          "bytes": 3729,
+          "sha256": "b063a2cede6463e1c03de4f80c41ac0c6511a3884f7ec4ffb4c49b5ff0f1631a"
+        },
+        {
+          "path": "screenshots/1-salt-crown.jpg",
+          "bytes": 124365,
+          "sha256": "96ee10bc91ad7e32daf7631182daf56161c97df521ec34af93b42e24a1173390"
+        },
+        {
+          "path": "screenshots/2-drift-charge.jpg",
+          "bytes": 125791,
+          "sha256": "6819fc517d36bdd7852e392464f4c9d27207acf3acde912190db04f7d0578f47"
+        },
+        {
+          "path": "screenshots/3-glass-final.jpg",
+          "bytes": 124501,
+          "sha256": "cedf231e3cd066a4e980ce1325213727b04f9e598c32d39aa55926abfb061168"
+        },
+        {
+          "path": "screenshots/4-classification.jpg",
+          "bytes": 62121,
+          "sha256": "480ce26ae7d917ad658f353c3fb4cd0535bc49975b2e97416895139d22b04f19"
+        }
+      ],
+      "manifest_sha256": "c37087e42d96c1ebcadd7c0880f8d928c8fae786d73669f46944e508026b1378"
+    }
+  ],
+  "byte_comparison": "All 12 artifact files identical",
+  "canonical_dossier": "PASS",
+  "dossier_schema": "makefun/dossier/v1",
+  "dossier_keys": [
+    "cover",
+    "images",
+    "schema",
+    "text"
+  ],
+  "dossier_bytes": 633866,
+  "game_files": 7,
+  "game_bytes": 49536,
+  "screenshots": [
+    {
+      "name": "1-salt-crown.jpg",
+      "query": "?shot=play",
+      "width": 1280,
+      "height": 800,
+      "bytes": 124365,
+      "sha256": "96ee10bc91ad7e32daf7631182daf56161c97df521ec34af93b42e24a1173390"
+    },
+    {
+      "name": "2-drift-charge.jpg",
+      "query": "?shot=drift",
+      "width": 1280,
+      "height": 800,
+      "bytes": 125791,
+      "sha256": "6819fc517d36bdd7852e392464f4c9d27207acf3acde912190db04f7d0578f47"
+    },
+    {
+      "name": "3-glass-final.jpg",
+      "query": "?track=1&shot=final",
+      "width": 1280,
+      "height": 800,
+      "bytes": 124501,
+      "sha256": "cedf231e3cd066a4e980ce1325213727b04f9e598c32d39aa55926abfb061168"
+    },
+    {
+      "name": "4-classification.jpg",
+      "query": "?shot=end",
+      "width": 1280,
+      "height": 800,
+      "bytes": 62121,
+      "sha256": "480ce26ae7d917ad658f353c3fb4cd0535bc49975b2e97416895139d22b04f19"
+    }
+  ],
+  "browser_evidence": "validation/browser.json (original successful run; not repeated)"
+}
