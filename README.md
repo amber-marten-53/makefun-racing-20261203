@@ -1,6 +1,8 @@
 # BRINE//VECTOR
 
-[![make.fun](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000) [![Rank](https://make.fun/badge/best-racing-game-20261202-2000/amber-marten-53/best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000) [![Reward](https://make.fun/badge/best-racing-game-20261202-2000/amber-marten-53/best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/amber-marten-53/makefun-racing-20261203/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/amber-marten-53/makefun-racing-20261203/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 **After the tide, we race.** An original salt-lake racing game for a desktop browser: six drivers, three laps, one finish line. Race across floodlit salt pans, brake into a bend, slide to charge your Vector Cell, and spend that charge on the exit.
 
